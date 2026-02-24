@@ -1,5 +1,6 @@
 <script setup>
 import { usePomodoro } from "./composables/usePomodoro"
+import Navbar from "./components/Navbar.vue"
 
 const {
   mode,
@@ -11,10 +12,9 @@ const {
   switchMode
 } = usePomodoro()
 </script>
-
 <template>
-  <div class="min-h-screen flex flex-col items-center justify-center bg-neutral-950 text-white space-y-8">
-
+  <div
+    class="min-h-screen flex flex-col items-center justify-center bg-background-light dark:bg-background-dark text-charcoal dark:text-slate-100 font-sans antialiased overflow-hidden selection:bg-primary/30">
     <h1 class="text-2xl font-semibold">
       {{ mode === "focus" ? "Focus Time" : "Break Time" }}
     </h1>
